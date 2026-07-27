@@ -1,5 +1,5 @@
 # MIKEVNGELDEV
-# 👋 Salut, moi c'est Mike (Ange N'GOUAN)
+# 👋 Salut, moi c'est MICHEL (ANGE N'GOUAN NIAMIEN)
 
 🚀 **Étudiant en Licence 1 Informatique (ASSRI)** à l'Université Polytechnique de Bingerville.
 Passionné par le **développement web, le scripting (Python), l'automatisation** et la **conception de bases de données**.
